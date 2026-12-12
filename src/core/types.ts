@@ -21,4 +21,4 @@ export interface YamlEntry {
  */
 export type YamlLayerConfig<
   TSchemas extends Record<string, any> = Record<never, any>,
-> = LayerConfig<TSchemas, YamlEntry>; // or YamlConfig?
+> = LayerConfig<TSchemas, YamlEntry>;

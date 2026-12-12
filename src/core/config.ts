@@ -13,8 +13,8 @@ import type { YamlEntry } from './types.ts';
  * import { defineConfig } from '@dephub/yaml-layer';
  *
  * export default defineConfig({
- *   contentDir: './content',
- *   outDir: './dist',
+ *   contentDir: './content/services',
+ *   outDir: './dist/services',
  * });
  * ```
  */
