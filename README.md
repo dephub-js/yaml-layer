@@ -126,11 +126,11 @@ await watcher({
 
 ### Available exports
 
-| Category   | Functions                  |
-| ---------- | -------------------------- |
-| **Core**   | `builder`, `watcher`       |
-| **Config** | `defineConfig`             |
-| **Types**  | `LayerConfig`, `YamlEntry` |
+| Category   | Functions                      |
+| ---------- | ------------------------------ |
+| **Core**   | `builder`, `watcher`           |
+| **Config** | `defineConfig`                 |
+| **Types**  | `YamlLayerConfig`, `YamlEntry` |
 
 ---
 
@@ -140,10 +140,10 @@ await watcher({
 content/
 └── services/
     ├── tech-support/
-    │   └── custom-script-writing-automation.yaml
+    │   ├── custom-script-writing-automation.yaml
     │   └── data-encryption-privacy-solutions.yaml
     └── web-development/
-        └── digital-presence.yaml
+        ├── digital-presence.yaml
         └── online-store.yaml
 ```
 
@@ -152,13 +152,11 @@ content/
 ```text
 dist/
 └── services/
-    ├── cache/
-    │   └── timestamp.json
     ├── tech-support/
-    │   └── custom-script-writing-automation.json
+    │   ├── custom-script-writing-automation.json
     │   └── data-encryption-privacy-solutions.json
     └── web-development/
-        └── digital-presence.json
+        ├── digital-presence.json
         └── online-store.json
 ```
 
