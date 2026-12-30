@@ -16,9 +16,6 @@ importers:
       '@dephub/read':
         specifier: ^1.0.8
         version: 1.0.8
-      '@dephub/schema':
-        specifier: ^1.0.3
-        version: 1.0.3
       '@dephub/slug':
         specifier: ^1.0.6
         version: 1.0.6
