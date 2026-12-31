@@ -1,5 +1,6 @@
 import type { BuilderConfig } from '@dephub/layer';
 
+import { writeLayerEntry } from '@dephub/layer-entry';
 import readFile from '@dephub/read';
 import { slug } from '@dephub/slug';
 import path from 'node:path';
@@ -19,5 +20,6 @@ export const yamlBuilderConfig: BuilderConfig<YamlEntry> = {
 
     return { ...data, _filePath: entry, _raw, _slug };
   },
+  tasks: [writeLayerEntry],
   version: __PKG_VERSION__,
 };
